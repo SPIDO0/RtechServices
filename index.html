@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R-Tech Services | Secure, Connect, and Power Your World</title>
+
+    <!-- Bootstrap (CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Your Custom CSS (MUST BE LAST) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- MATRIX CYBER LOADER -->
+    <div id="page-loader">
+
+        <!-- Matrix Background -->
+        <canvas id="matrixCanvas"></canvas>
+
+        <!-- Loader Content -->
+        <div class="loader-center">
+
+            <div class="shield-core">
+                <i class="fas fa-shield-alt"></i>
+            </div>
+
+            <!-- Floating security elements -->
+            <i class="fas fa-video floating f1"></i>
+            <i class="fas fa-microchip floating f2"></i>
+            <i class="fas fa-network-wired floating f3"></i>
+            <i class="fas fa-server floating f4"></i>
+            <i class="fas fa-lock floating f5"></i>
+
+            <h2>R-Tech Secure Boot</h2>
+
+            <div class="progress-box">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="progress-text" id="progressText">0%</div>
+            </div>
+
+            <p class="loading-text">Initializing secure architecture...</p>
+
+        </div>
+    </div>
+    <!-- Notification Bar -->
+    <div class="notification-bar">
+        <span>🔥 Special Offer: Get 15% off on all security systems this month! Limited time only.</span>
+        <button class="close-btn">&times;</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-shield-alt"></i> R-Tech Services
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item"><a class="btn btn-accent ms-2" href="#quote">Request a Quote</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <h1>Secure, Connect, and Power Your World with R-Tech</h1>
+                    <p>Comprehensive security, communication, and energy solutions for homes and businesses. Cutting-edge technology tailored to your needs.</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#products" class="btn btn-accent btn-lg">View Products</a>
+                        <a href="#quote" class="btn btn-outline-light btn-lg">Request a Quote</a>
+                    </div>
+                </div>
+                <div class="col-lg-5 d-none d-lg-block">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="img-fluid rounded-3 shadow" alt="Security System" style="transform: rotate(3deg);">
+                        <img src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="img-fluid rounded-3 shadow position-absolute top-50 start-50" alt="Solar Panel" style="width: 70%; transform: translate(-30%, -30%) rotate(-5deg); z-index: 2;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="featured-categories py-5">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-2">
+                <div class="category-card text-center p-3 rounded-4 shadow-sm">
+                    <i class="fas fa-video fa-2x mb-2"></i>
+                    <h6 class="mb-0">CCTV Systems</h6>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-2">
+                <div class="category-card text-center p-3 rounded-4 shadow-sm">
+                    <i class="fas fa-phone-alt fa-2x mb-2"></i>
+                    <h6 class="mb-0">PABX Systems</h6>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-2">
+                <div class="category-card text-center p-3 rounded-4 shadow-sm">
+                    <i class="fas fa-door-open fa-2x mb-2"></i>
+                    <h6 class="mb-0">Video Door Phones</h6>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-2">
+                <div class="category-card text-center p-3 rounded-4 shadow-sm">
+                    <i class="fas fa-solar-panel fa-2x mb-2"></i>
+                    <h6 class="mb-0">Solar Solutions</h6>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-2">
+                <div class="category-card text-center p-3 rounded-3 shadow-sm">
+                    <i class="fas fa-network-wired fa-2x mb-2"></i>
+                    <h6 class="mb-0">Networking</h6>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-2">
+                <div class="category-card text-center p-3 rounded-4 shadow-sm">
+                    <i class="fas fa-fingerprint fa-2x mb-2"></i>
+                    <h6 class="mb-0">Biometric Systems</h6>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>About R-Tech Services</h2>
+                <p>We provide cutting-edge security and technology solutions to protect what matters most to you.</p>
+            </div>
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="bg-white p-4 rounded-3 shadow-sm h-100">
+                                <i class="fas fa-bullseye fa-3x text-primary mb-3"></i>
+                                <h4>Our Mission</h4>
+                                <p>To deliver innovative, reliable security and technology solutions that empower our clients and create safer environments.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="bg-white p-4 rounded-3 shadow-sm h-100">
+                                <i class="fas fa-eye fa-3x text-primary mb-3"></i>
+                                <h4>Our Vision</h4>
+                                <p>To be the leading provider of integrated security and technology solutions in our region.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="bg-white p-4 rounded-3 shadow-sm h-100">
+                                <i class="fas fa-handshake fa-3x text-primary mb-3"></i>
+                                <h4>Our Values</h4>
+                                <p>Integrity, Innovation, Customer Focus, and Excellence in everything we do.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="bg-white p-4 rounded-3 shadow-sm h-100">
+                                <i class="fas fa-users fa-3x text-primary mb-3"></i>
+                                <h4>Our Team</h4>
+                                <p>Certified professionals with extensive experience in security and technology solutions.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="bg-white p-5 rounded-3 shadow-sm">
+                        <h3 class="mb-4">Why Choose R-Tech Services?</h3>
+                        <ul class="list-unstyled">
+                            <li class="mb-3 d-flex">
+                                <i class="fas fa-check-circle text-success me-3 mt-1"></i>
+                                <div>
+                                    <h5>Expert Solutions</h5>
+                                    <p class="mb-0">Tailored security systems designed for your specific needs</p>
+                                </div>
+                            </li>
+                            <li class="mb-3 d-flex">
+                                <i class="fas fa-check-circle text-success me-3 mt-1"></i>
+                                <div>
+                                    <h5>Quality Products</h5>
+                                    <p class="mb-0">We use only industry-leading brands and technologies</p>
+                                </div>
+                            </li>
+                            <li class="mb-3 d-flex">
+                                <i class="fas fa-check-circle text-success me-3 mt-1"></i>
+                                <div>
+                                    <h5>Professional Installation</h5>
+                                    <p class="mb-0">Certified technicians ensure perfect setup and configuration</p>
+                                </div>
+                            </li>
+                            <li class="d-flex">
+                                <i class="fas fa-check-circle text-success me-3 mt-1"></i>
+                                <div>
+                                    <h5>24/7 Support</h5>
+                                    <p class="mb-0">Round-the-clock monitoring and technical assistance</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Section -->
+    <section class="founder-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Meet Our Founder</h2>
+                <p>40+ years of expertise in security and technology solutions</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="founder-card">
+                        <div class="founder-image">
+                            <div>
+                                <h3 class="founder-name">Rafique.LG</h3>
+                                <p class="founder-title">Founder & Chief Technology Officer</p>
+                            </div>
+                        </div>
+                        <div class="founder-content">
+                            <p>With over four decades of experience in the security and technology industry, Rafique.LG has been at the forefront of innovation in Nigeria's security solutions landscape. His journey began in the early 1980s when he recognized the growing need for reliable security systems in commercial and residential spaces.</p>
+                            
+                            <p class="founder-quote">"Security isn't just about technology; it's about creating peace of mind. For 40 years, I've dedicated my career to developing solutions that protect what matters most."</p>
+                            
+                            <div class="milestones">
+                                <div class="milestone">
+                                    <div class="milestone-icon">
+                                        <i class="fas fa-lightbulb"></i>
+                                    </div>
+                                    <div class="milestone-content">
+                                        <h5>1983 - The Beginning</h5>
+                                        <p>Started as a security systems technician, installing the first generation of CCTV systems in Lagos businesses.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="milestone">
+                                    <div class="milestone-icon">
+                                        <i class="fas fa-building"></i>
+                                    </div>
+                                    <div class="milestone-content">
+                                        <h5>1995 - R-Tech Founded</h5>
+                                        <p>Established R-Tech Services with a vision to provide comprehensive security solutions across Nigeria.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="milestone">
+                                    <div class="milestone-icon">
+                                        <i class="fas fa-globe"></i>
+                                    </div>
+                                    <div class="milestone-content">
+                                        <h5>2010 - Solar Expansion</h5>
+                                        <p>Pioneered the integration of solar technology with security systems to ensure uninterrupted protection.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="milestone">
+                                    <div class="milestone-icon">
+                                        <i class="fas fa-medal"></i>
+                                    </div>
+                                    <div class="milestone-content">
+                                        <h5>Today - Industry Leader</h5>
+                                        <p>Under Rafique's leadership, R-Tech has become one of Nigeria's most trusted security solution providers.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <p>Rafique's hands-on approach and deep technical knowledge have been instrumental in developing R-Tech's reputation for excellence. Even today, he personally oversees complex installations and mentors the next generation of security technology specialists.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Products Section -->
+    <section id="products" class="section bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Products</h2>
+                <p>Explore our wide range of cutting-edge security and technology solutions</p>
+            </div>
+            
+            <div class="row mb-4">
+                <div class="col-md-8 mx-auto">
+                    <div class="input-group search-box">
+                         <input type="text" class="form-control" placeholder="Search products...">
+                             <button class="btn btn-primary" type="button">
+                                 <i class="fas fa-search me-1"></i> Search
+                             </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1585123334904-845d60e97b29?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="CCTV Camera">
+                            <span class="category-badge">CCTV</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">4K Ultra HD Security Camera</h5>
+                            <p class="card-text">Advanced surveillance with crystal clear 4K resolution, night vision, and weatherproof design.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="fw-bold text-primary">$149.99</span>
+                                <button class="btn btn-sm btn-outline-primary">Add to Inquiry</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1585123334904-845d60e97b29?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Video Door Phone">
+                            <span class="category-badge">Door Phone</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Smart Video Door Phone</h5>
+                            <p class="card-text">7-inch touchscreen display, two-way audio, night vision, and smartphone integration.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="fw-bold text-primary">$249.99</span>
+                                <button class="btn btn-sm btn-outline-primary">Add to Inquiry</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1585123334904-845d60e97b29?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Solar Panel">
+                            <span class="category-badge">Solar</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Premium Solar Panel Kit</h5>
+                            <p class="card-text">High-efficiency 300W solar panels with mounting kit and 5-year warranty.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="fw-bold text-primary">$299.99</span>
+                                <button class="btn btn-sm btn-outline-primary">Add to Inquiry</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1585123334904-845d60e97b29?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Biometric System">
+                            <span class="category-badge">Biometric</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Fingerprint Access Control</h5>
+                            <p class="card-text">Advanced biometric system with 500-user capacity and anti-spoofing technology.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="fw-bold text-primary">$179.99</span>
+                                <button class="btn btn-sm btn-outline-primary">Add to Inquiry</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-primary">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Comparison Feature -->
+    <section class="comparison-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Product Comparison</h2>
+                <p>Compare our top products to find the best solution for your needs</p>
+            </div>
+            
+            <div class="row mb-4">
+                <div class="col-md-8 mx-auto">
+                    <div class="bg-white p-4 rounded-3 shadow-sm text-center">
+                        <h4>Select products to compare</h4>
+                        <div class="d-flex flex-wrap justify-content-center gap-3 mt-3">
+                            <div class="comparison-card" data-id="1">
+                                <i class="fas fa-video fa-2x text-primary"></i>
+                                <h5>4K Security Camera</h5>
+                                <div class="price">$149.99</div>
+                            </div>
+                            <div class="comparison-card" data-id="2">
+                                <i class="fas fa-door-open fa-2x text-primary"></i>
+                                <h5>Video Door Phone</h5>
+                                <div class="price">$249.99</div>
+                            </div>
+                            <div class="comparison-card" data-id="3">
+                                <i class="fas fa-solar-panel fa-2x text-primary"></i>
+                                <h5>Solar Panel Kit</h5>
+                                <div class="price">$299.99</div>
+                            </div>
+                            <div class="comparison-card" data-id="4">
+                                <i class="fas fa-fingerprint fa-2x text-primary"></i>
+                                <h5>Biometric System</h5>
+                                <div class="price">$179.99</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="comparison-table">
+                <div class="comparison-header">
+                    <h4>Product Comparison</h4>
+                    <p>Compare features and specifications</p>
+                </div>
+                
+                <div class="comparison-feature">
+                    <div class="comparison-feature-title">Resolution</div>
+                    <div class="comparison-feature-values">
+                        <div class="comparison-feature-value">4K</div>
+                        <div class="comparison-feature-value">1080p</div>
+                        <div class="comparison-feature-value">-</div>
+                        <div class="comparison-feature-value">-</div>
+                    </div>
+                </div>
+                
+                <div class="comparison-feature">
+                    <div class="comparison-feature-title">Night Vision</div>
+                    <div class="comparison-feature-values">
+                        <div class="comparison-feature-value"><i class="fas fa-check text-success"></i></div>
+                        <div class="comparison-feature-value"><i class="fas fa-check text-success"></i></div>
+                        <div class="comparison-feature-value">-</div>
+                        <div class="comparison-feature-value">-</div>
+                    </div>
+                </div>
+                
+                <div class="comparison-feature">
+                    <div class="comparison-feature-title">Weatherproof</div>
+                    <div class="comparison-feature-values">
+                        <div class="comparison-feature-value"><i class="fas fa-check text-success"></i></div>
+                        <div class="comparison-feature-value"><i class="fas fa-check text-success"></i></div>
+                        <div class="comparison-feature-value"><i class="fas fa-check text-success"></i></div>
+                        <div class="comparison-feature-value"><i class="fas fa-times text-danger"></i></div>
+                    </div>
+                </div>
+                
+                <div class="comparison-feature">
+                    <div class="comparison-feature-title">Warranty</div>
+                    <div class="comparison-feature-values">
+                        <div class="comparison-feature-value">2 Years</div>
+                        <div class="comparison-feature-value">3 Years</div>
+                        <div class="comparison-feature-value">5 Years</div>
+                        <div class="comparison-feature-value">2 Years</div>
+                    </div>
+                </div>
+                
+                <div class="comparison-feature">
+                    <div class="comparison-feature-title">Smart Integration</div>
+                    <div class="comparison-feature-values">
+                        <div class="comparison-feature-value"><i class="fas fa-check text-success"></i></div>
+                        <div class="comparison-feature-value"><i class="fas fa-check text-success"></i></div>
+                        <div class="comparison-feature-value"><i class="fas fa-times text-danger"></i></div>
+                        <div class="comparison-feature-value"><i class="fas fa-check text-success"></i></div>
+                    </div>
+                </div>
+                
+                <div class="comparison-feature">
+                    <div class="comparison-feature-title">Mobile App</div>
+                    <div class="comparison-feature-values">
+                        <div class="comparison-feature-value"><i class="fas fa-check text-success"></i></div>
+                        <div class="comparison-feature-value"><i class="fas fa-check text-success"></i></div>
+                        <div class="comparison-feature-value"><i class="fas fa-times text-danger"></i></div>
+                        <div class="comparison-feature-value"><i class="fas fa-check text-success"></i></div>
+                    </div>
+                </div>
+                
+                <div class="comparison-actions">
+                    <button class="btn btn-primary">Request Quote</button>
+                    <button class="btn btn-outline-primary">Download Specs</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>Comprehensive solutions from installation to ongoing support</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h4>Professional Installation</h4>
+                        <p>Expert setup of all security and communication systems with minimal disruption.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h4>Maintenance & Support</h4>
+                        <p>Regular check-ups, updates, and 24/7 technical support for all systems.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h4>Consultation</h4>
+                        <p>Custom security assessments and technology planning for your specific needs.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <i class="fas fa-puzzle-piece"></i>
+                        </div>
+                        <h4>Custom Solutions</h4>
+                        <p>Tailor-made systems designed to address your unique security challenges.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h4>Web Development</h4>
+                        <p>Modern, responsive websites and web applications tailored to your business needs.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4>Digital Marketing</h4>
+                        <p>Comprehensive digital strategies to grow your online presence and customer base.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Clients Say</h2>
+                <p>Trusted by businesses and homeowners across the region</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-10 mx-auto">
+                    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <div class="testimonial-card">
+                                    <p class="mb-4">R-Tech installed our CCTV system and solar panels last year. Their team was professional, knowledgeable, and completed the work ahead of schedule. The systems have been flawless and their support team is always responsive.</p>
+                                    <div class="testimonial-author">
+                                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="John Smith">
+                                        <div>
+                                            <h5 class="mb-0">John Smith</h5>
+                                            <p class="mb-0 text-muted">Business Owner</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="testimonial-card">
+                                    <p class="mb-4">The biometric access system R-Tech installed at our office has significantly improved our security. Their technicians were extremely professional and took the time to train our staff. I highly recommend their services.</p>
+                                    <div class="testimonial-author">
+                                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Johnson">
+                                        <div>
+                                            <h5 class="mb-0">Sarah Johnson</h5>
+                                            <p class="mb-0 text-muted">Office Manager</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Get in touch with our team for inquiries and support</p>
+            </div>
+            
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <div class="contact-form">
+                        <h3 class="mb-4">Send us a message</h3>
+                        <form>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Your Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" class="form-control" placeholder="Your Email" required>
+                                </div>
+                            </div>
+                            <input type="text" class="form-control" placeholder="Subject">
+                            <select class="form-select" aria-label="Inquiry Type">
+                                <option selected>Select Inquiry Type</option>
+                                <option value="1">Product Information</option>
+                                <option value="2">Service Request</option>
+                                <option value="3">Technical Support</option>
+                                <option value="4">Billing Inquiry</option>
+                            </select>
+                            <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                            <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3619.9907421817807!2d67.02197737440797!3d24.8641657779268!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e6cece72ea5%3A0x277697bba8fc4a96!2sKohinoor%20Electronc%20Market%2C%20Abdullah%20Haroon%20Rd%2C%20Preedy%20Quarters%20Karachi%2C%20Pakistan!5e0!3m2!1sen!2s!4v1776270811228!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    
+                    <div class="row mt-4">
+                        <div class="col-md-6">
+                            <div class="bg-light p-3 rounded-3 mb-3">
+                                <h5><i class="fas fa-map-marker-alt text-primary me-2"></i> Our Location</h5>
+                                <p class="mb-0"> BO/106, Kohinoor Market, Saddar, Karachi, Pakistan</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="bg-light p-3 rounded-3 mb-3">
+                                <h5><i class="fas fa-phone-alt text-primary me-2"></i> Call Us</h5>
+                                <p class="mb-0">+92 300 3495304</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="bg-light p-3 rounded-3">
+                                <h5><i class="fas fa-envelope text-primary me-2"></i> Email Us</h5>
+                                <p class="mb-0">rafique.lg.tech@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="bg-light p-3 rounded-3">
+                                <h5><i class="fab fa-whatsapp text-primary me-2"></i> WhatsApp</h5>
+                                <p class="mb-0">+92 300 3495304</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container text-center">
+            <h3>Stay Updated with Our Latest Offers</h3>
+            <p>Subscribe to our newsletter for exclusive deals, new product announcements, and security tips.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section id="quote" class="section text-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <h2 class="mb-4">Request a Free Quote</h2>
+                    <p class="mb-4">Get a personalized quote for your security or energy solution needs. Our experts will analyze your requirements and provide the best solution for your budget.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-3"><i class="fas fa-check-circle me-2"></i> No obligation, free consultation</li>
+                        <li class="mb-3"><i class="fas fa-check-circle me-2"></i> Customized solutions</li>
+                        <li><i class="fas fa-check-circle me-2"></i> Competitive pricing</li>
+                    </ul>
+                </div>
+                <div class="col-lg-5">
+                    <div class="bg-white p-4 rounded-3 shadow">
+                        <h3 class="text-dark mb-4">Get Started</h3>
+                        <form>
+                            <input type="text" class="form-control mb-3" placeholder="Your Name" required>
+                            <input type="email" class="form-control mb-3" placeholder="Your Email" required>
+                            <input type="tel" class="form-control mb-3" placeholder="Phone Number">
+                            <select class="form-select mb-3" required>
+                                <option value="" disabled selected>Select Service Type</option>
+                                <option>CCTV & Surveillance</option>
+                                <option>PABX Systems</option>
+                                <option>Video Door Phones</option>
+                                <option>Solar Solutions</option>
+                                <option>Networking</option>
+                                <option>Biometric Systems</option>
+                                <option>Other</option>
+                            </select>
+                            <textarea class="form-control mb-3" rows="3" placeholder="Project Details"></textarea>
+                            <button type="submit" class="btn btn-accent w-100">Request Quote</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <a class="navbar-brand mb-3" href="#">
+                        <i class="fas fa-shield-alt"></i> R-Tech Services
+                    </a>
+                    <p>Providing cutting-edge security, communication, and energy solutions for homes and businesses since 2010.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-4">
+                    <h5>Our Products</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">CCTV Systems</a></li>
+                        <li><a href="#">PABX Systems</a></li>
+                        <li><a href="#">Video Door Phones</a></li>
+                        <li><a href="#">Solar Solutions</a></li>
+                        <li><a href="#">Networking</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-4 col-md-4">
+                    <h5>Contact Info</h5>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt me-2"></i> BO/106, Kohinoor Market, Saddar, Karachi, Pakistan</li>
+                        <li><i class="fas fa-phone-alt me-2"></i> +92 3003495304</li>
+                        <li><i class="fas fa-envelope me-2"></i>rafique.lg.tech@gmail.com </li>
+                        <li><i class="fas fa-clock me-2"></i> Mon-Fri: 9AM - 6PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 R-Tech Services. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/923003495304" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <div class="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Live Chat Widget -->
+    <div class="live-chat">
+        <div class="chat-toggle">
+            <i class="fas fa-comments"></i>
+        </div>
+        <div class="chat-box">
+            <div class="chat-header">
+                <h3>Live Support</h3>
+                <button class="close-chat">&times;</button>
+            </div>
+            <div class="chat-body">
+                <div class="message received">
+                    Hello! How can we assist you today?
+                </div>
+            </div>
+            <div class="chat-footer">
+                <input type="text" placeholder="Type your message...">
+                <button><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+        <!-- Bootstrap & JS Scripts -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script>
+            // Initialize AOS
+            AOS.init({
+                duration: 1000,
+                once: true
+            });
+        </script>
+        <script src="script.js"></script>
+</body>
+</html>
+
